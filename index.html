@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus | Modern Digital Solutions</title>
+    <meta name="description" content="A premium, modern responsive website built using advanced CSS and HTML5.">
+
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body data-theme="light">
+
+    <!-- Header / Navigation -->
+    <header id="header">
+        <div class="container">
+            <nav>
+                <a href="#" class="logo">Nexus.</a>
+
+                <ul class="nav-links">
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+
+                <div class="nav-actions">
+                    <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Dark Mode">
+                        <i class="fa-solid fa-moon"></i>
+                    </button>
+
+                    <div class="hamburger" id="hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <span class="hero-subtitle">Welcome to the future</span>
+                    <h1>Designing digital experiences that inspire.</h1>
+                    <p>We blend strategy, design, and technology to build stunning web applications with advanced CSS,
+                        flexible layouts, and modern aesthetics.</p>
+                    <div class="hero-btns">
+                        <a href="#services" class="btn btn-primary">Our Services</a>
+                        <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+            <div class="container about-grid">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        alt="Team Collaboration">
+                </div>
+                <div class="about-text">
+                    <span class="section-badge">Who we are</span>
+                    <h2>Innovating the digital landscape</h2>
+                    <p>We are a team of passionate designers and developers dedicated to creating digital solutions that
+                        are not only beautiful but also highly functional. By leveraging the latest CSS techniques, we
+                        deliver premium user experiences.</p>
+                    <p>Our approach is centered around clean design, semantic code, and accessibility, ensuring your
+                        product stands out in an ever-evolving market.</p>
+                    <a href="#contact" class="btn btn-primary">Learn More</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-badge">Our Expertise</span>
+                    <h2>What we offer</h2>
+                    <p>Cutting-edge web design and development services tailored to your needs.</p>
+                </div>
+
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="card-icon"><i class="fa-solid fa-code"></i></div>
+                        <h3>Web Development</h3>
+                        <p>Responsive, performant, and scalable web applications built with modern tools.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="card-icon"><i class="fa-solid fa-pen-nib"></i></div>
+                        <h3>UI/UX Design</h3>
+                        <p>Intuitive user interfaces and seamless experiences designed for high engagement.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="card-icon"><i class="fa-solid fa-mobile-screen"></i></div>
+                        <h3>Mobile First</h3>
+                        <p>Designs that look and work perfectly on any screen size, from mobile to desktop.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="gallery">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-badge">Portfolio</span>
+                    <h2>Recent projects</h2>
+                </div>
+
+                <div class="gallery-grid">
+                    <div class="gallery-img"><img
+                            src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                            alt="Project 1"></div>
+                    <div class="gallery-img"><img
+                            src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                            alt="Project 2"></div>
+                    <div class="gallery-img wide-img"><img
+                            src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80"
+                            alt="Project 3"></div>
+                    <div class="gallery-img"><img
+                            src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                            alt="Project 4"></div>
+                    <div class="gallery-img"><img
+                            src="https://images.unsplash.com/photo-1507721999472-8ed4421c4af2?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                            alt="Project 5"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <div class="container contact-wrapper">
+                <div class="contact-info">
+                    <h2>Let's work together</h2>
+                    <p>Ready to start your next project? Get in touch with us.</p>
+                    <ul class="contact-details">
+                        <li><i class="fa-solid fa-location-dot"></i> 123 Innovation Drive, Tech City</li>
+                        <li><i class="fa-solid fa-envelope"></i> hello@nexus.com</li>
+                        <li><i class="fa-solid fa-phone"></i> +1 (555) 123-4567</li>
+                    </ul>
+                </div>
+                <div class="contact-form-container">
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" placeholder="john@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="5" placeholder="How can we help?" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary form-submit">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section Placeholder -->
+        <section id="services" class="services">
+            <div class="container">
+                <!-- Content will be added in next step -->
+            </div>
+        </section>
+
+        <!-- Gallery Section Placeholder -->
+        <section id="gallery" class="gallery">
+            <div class="container">
+                <!-- Content will be added in next step -->
+            </div>
+        </section>
+
+        <!-- Contact Section Placeholder -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <!-- Content will be added in next step -->
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer Placeholder -->
+    <footer>
+        <div class="container">
+            <!-- Content will be added in next step -->
+        </div>
+    </footer>
+
+    <!-- Custom script -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
